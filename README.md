@@ -106,6 +106,11 @@ My focus is on transforming complex business challenges into scalable, data-driv
 ### Certifications
 
 [![AttackIQ](https://img.shields.io/badge/AttackIQ-Foundations_of_AI_Security-E4002B?style=flat-square)](https://www.josipjukic.com)
+[![aiLights](https://img.shields.io/badge/aiLights-Hack_Apertus_Track_2A_%282026%29-0A66C2?style=flat-square)](https://www.josipjukic.com)
+[![n8n Essentials](https://img.shields.io/badge/n8n_Academy-n8n_Essentials_First_Workflows-EA4B71?style=flat-square)](https://www.josipjukic.com)
+[![n8n Quickstart](https://img.shields.io/badge/n8n_Academy-n8n_Quickstart-EA4B71?style=flat-square)](https://www.josipjukic.com)
+[![FHNW MAKEathon](https://img.shields.io/badge/FHNW-MAKEathon_2025_%281_ECTS%29-D71920?style=flat-square)](https://www.josipjukic.com)
+[![SIZ Informatik](https://img.shields.io/badge/SIZ-Informatik--Anwender_I_2011-555555?style=flat-square)](https://www.josipjukic.com)
 
 </div>
 

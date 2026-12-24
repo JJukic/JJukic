@@ -82,6 +82,7 @@ My focus is on transforming complex business challenges into scalable, data-driv
 ![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
 ![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=flat-square&logo=openai&logoColor=white)
 ![Hugging Face](https://img.shields.io/badge/Hugging_Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black)
+![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=flat-square&logo=langchain&logoColor=white)
 
 ### Backend, Frontend & Databases
 
@@ -101,11 +102,16 @@ My focus is on transforming complex business challenges into scalable, data-driv
 
 </div>
 
-### Cybersecurity & Certifications
-
 <div align="center">
 
+### Certifications
+
 [![AttackIQ](https://img.shields.io/badge/AttackIQ-Foundations_of_AI_Security-E4002B?style=flat-square)](https://www.josipjukic.com)
+[![aiLights](https://img.shields.io/badge/aiLights-Hack_Apertus_Track_2A_%282026%29-0A66C2?style=flat-square)](https://www.josipjukic.com)
+[![n8n Essentials](https://img.shields.io/badge/n8n_Academy-n8n_Essentials_First_Workflows-EA4B71?style=flat-square)](https://www.josipjukic.com)
+[![n8n Quickstart](https://img.shields.io/badge/n8n_Academy-n8n_Quickstart-EA4B71?style=flat-square)](https://www.josipjukic.com)
+[![FHNW MAKEathon](https://img.shields.io/badge/FHNW-MAKEathon_2025_%281_ECTS%29-D71920?style=flat-square)](https://www.josipjukic.com)
+[![SIZ Informatik](https://img.shields.io/badge/SIZ-Informatik--Anwender_I_2011-555555?style=flat-square)](https://www.josipjukic.com)
 
 </div>
 

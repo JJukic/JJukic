@@ -101,6 +101,14 @@ My focus is on transforming complex business challenges into scalable, data-driv
 
 </div>
 
+### Cybersecurity & Certifications
+
+<div align="center">
+
+[![AttackIQ](https://img.shields.io/badge/AttackIQ-Foundations_of_AI_Security-E4002B?style=flat-square)](https://www.josipjukic.com)
+
+</div>
+
 ## GitHub Analytics
 
 <div align="center">
